@@ -1,0 +1,49 @@
+
+body{
+    font-family: "Comic Sans MS" , sans-serif;
+    margin: 20px;
+    text-align: center;
+    color: #AFB3B7;
+    background-image: linear-gradient(to right, #A9c4c4, #E1DED9);
+}
+h1{
+    color: #69818D;
+}
+p{
+    font-size: 1.1em;
+    margin-top: 10px;
+}
+.main{
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    border: 2px;
+    border-radius: 15px;
+    background: #132E35;
+    box-shadow: 2px 2px 5px #000;
+}
+
+.footer{
+    color:black;
+}
+button{
+    font-family: "Comic Sans MS" , sans-serif;
+    background: #AFB3B7;
+    color: #132E35;
+    padding: 15px 32px;
+    border-radius: 20px;
+    display: inline-block;
+    font-size: 1.1em;
+    cursor: pointer;
+
+}
+button:hover{
+    background: #132E35;
+    color: #AFB3B7;
+    border-color: #AFB3B7;
+}
+#status{
+    color: #AFB3B7;
+    font-weight: bold;
+    margin-top: 10px;
+}
